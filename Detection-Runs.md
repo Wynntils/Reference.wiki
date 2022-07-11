@@ -34,9 +34,9 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 
 ### Signed up helpers
 
-⚠️ **Detection Runs is currently broken on Beta. For the moment, we will only collect data for production. If you have signed up for beta, feel free to make an additional run for production instead of the same area.**
+⚠️ **Make sure you are on Cutting Edge versions, and not Stable releases of Wynntils.**
 
-| Area                   | Helper Production | ( ~Helper Beta~ -- *cancelled for now*)    |
+| Area                   | Helper Production | Helper Beta    |
 |------------------------|-------------------|----------------|
 | **Western Wynn**       | lucy              |                |
 | **Eastern Wynn**       | TGDevourer        |                |
