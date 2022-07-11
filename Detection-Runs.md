@@ -40,7 +40,7 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 |------------------------|-------------------|----------------|
 | **Western Wynn**       | lucy              |                |
 | **Eastern Wynn**       | TGDevourer        |                |
-| **Almuj Desert**       | TomaSajt          |                |
+| **Almuj Desert**       | TomaSajt          | 2eZ4u          |
 | **Nesaak area**        | GiantWolf (possibly incomplete) | Ash            |
 | **Dernel area**        | Nic ✅            |                |
 | **Corkus**             | Nic               |                |
