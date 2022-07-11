@@ -40,8 +40,8 @@ When you have finished the Detection Run, please name the last saved file like t
 | **Eastern Wynn**       | TGDevourer        |                |
 | **Almuj Desert**       | TomaSajt          |                |
 | **Nesaak area**        | GiantWolf         | Ash            |
-| **Dernel area**        | Nic               |                |
-| **Corkus**             |                   |                |
+| **Dernel area**        | Nic ✅            |                |
+| **Corkus**             | Nic               |                |
 | **The Sea**            | Massisei          | Trekkie_Cow124 |
 | **Western Gavel**      | AAR360 (🇧🇩)       |                |
 | **Middle Gavel**       |                   |                |
