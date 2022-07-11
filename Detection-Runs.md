@@ -20,7 +20,9 @@ When you are covering an area, make sure to err on the side of including too muc
 
 ### How to do a Detection Run
 
-You just need to run (or walk, or ride...) around in the area. You need to get close enough for the entities to load. If you are unsure, make sure you can see them. You do not need to cover areas where you *know* there is no POIs (like up on mountains, on unhabited parts of the sea and desert etc). You need to do nothing special to start a Detection Run. But to minimize noise in your file, please first go to a good place to start your run, log out and log in again to clear the detection buffer.
+⚠️ First, start by going to Wynntils settings, **Map** > **Telemetry** > **Enable Location Detection**. This needs to be turned on! 
+
+You just need to run (or walk, or ride...) around in the area. You need to get close enough for the entities to load. If you are unsure, make sure you can see them. You do not need to cover areas where you *know* there is no POIs (like up on mountains, on unhabited parts of the sea and desert etc). You need to do nothing special to start a Detection Run (apart from turning on the setting). But to minimize noise in your file, please first go to a good place to start your run, log out and log in again to clear the detection buffer.
 
 To save the POIs you've detected so far, give the command `/detection <filename>`. The file is then found in your `.minecraft` directory. You can save multiple times during the run, to be safe against crashes etc. The data is only cleared when you log out from the server. 
 
