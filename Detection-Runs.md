@@ -34,7 +34,7 @@ When you have finished the Detection Run, please name the last saved file like t
 
 ⚠️ **Detection Runs is currently broken on Beta. For the moment, we will only collect data for production. If you have signed up for beta, feel free to make an additional run for production instead of the same area.**
 
-| Area                   | Helper Production | Helper Beta    |
+| Area                   | Helper Production | ( ~Helper Beta~ -- *cancelled for now*)    |
 |------------------------|-------------------|----------------|
 | **Western Wynn**       | lucy              |                |
 | **Eastern Wynn**       | TGDevourer        |                |
@@ -44,7 +44,7 @@ When you have finished the Detection Run, please name the last saved file like t
 | **Corkus**             | Nic               |                |
 | **The Sea**            | Massisei          | Trekkie_Cow124 |
 | **Western Gavel**      | AAR360 (🇧🇩)       |                |
-| **Middle Gavel**       |                   |                |
+| **Middle Gavel**       | Trekkie_Cow124    |                |
 | **Eastern Gavel**      | TaintedLion       | TaintedLion    |
 | **Realm of Light**     |                   | SpartanBob     |
 | **The Void**           |                   | SpartanBob     |
