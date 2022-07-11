@@ -19,3 +19,21 @@ The purpose of a Detection Run is to let Wynntils gather information about POI (
 You can save multiple times during the run, to be safe against crashes etc. The data is only cleared when you log out from the server. No command is needed to start recording data for the detection run. But to minimize noise in your file, please first go to a good place to start your run, log out and log in again to clear the detection buffer.
 
 To get a feel for how "far" away detection works (as far as entities are loaded), you can make a small recording just after logging in. The `/detection` command will tell you how many POIs it wrote, and you can also look at the file (it's a normal text file, with one POI per line). You will soon understand roughly how close you need to be to places to have them recorded.
+
+Signed up helpers:
+
+| Area                   | Helper Production | Helper Beta |
+|------------------------|-------------------|-------------|
+| **Western Wynn**       |                   |             |
+| **Eastern Wynn**       |                   |             |
+| **Almuj Desert**       |                   |             |
+| **Nesaak area**        |                   |             |
+| **Dernel area**        |                   |             |
+| **Corkus**             |                   |             |
+| **The Sea**            |                   |             |
+| **Western Gavel**      |                   |             |
+| **Middle Gavel**       |                   |             |
+| **Eastern Gavel**      |                   |             |
+| **Realm of Light**     |                   |             |
+| **The Void**           |                   |             |
+| **The Silent Expanse** |                   |             |
