@@ -36,7 +36,7 @@ When you have finished the Detection Run, please name the last saved file like t
 | **Nesaak area**        | GiantWolf         |             |
 | **Dernel area**        |                   |             |
 | **Corkus**             |                   |             |
-| **The Sea**            |                   | Trekkie_Cow124 |
+| **The Sea**            | Massisei          | Trekkie_Cow124 |
 | **Western Gavel**      |                   |             |
 | **Middle Gavel**       |                   |             |
 | **Eastern Gavel**      | TaintedLion       | TaintedLion |
