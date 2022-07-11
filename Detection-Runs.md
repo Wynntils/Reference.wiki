@@ -46,7 +46,7 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 | **Nesaak area**        | GiantWolf ✅      | Ash ✅          |
 | **Dernel area**        | Nic ✅            | SpartanBob      |
 | **Corkus**             | Nic ✅             | Ash            |
-| **The Sea**            | Massisei          | Trekkie_Cow124, Ash |
+| **The Sea**            | Massisei          | Trekkie_Cow124 ✅, Ash |
 | **Western Gavel**      | AAR360 (🇧🇩)       |                |
 | **Middle Gavel**       | Trekkie_Cow124 ✅  |                |
 | **Canyon of the Lost** | TaintedLion ✅     |               |
