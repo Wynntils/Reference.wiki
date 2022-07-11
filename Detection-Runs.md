@@ -43,7 +43,7 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 | **Almuj Desert**       | TomaSajt          | 2eZ4u          |
 | **Nesaak area**        | GiantWolf (possibly incomplete) | Ash            |
 | **Dernel area**        | Nic ✅            |                |
-| **Corkus**             | Nic               |                |
+| **Corkus**             | Nic ✅             |                |
 | **The Sea**            | Massisei          | Trekkie_Cow124 |
 | **Western Gavel**      | AAR360 (🇧🇩)       |                |
 | **Middle Gavel**       | Trekkie_Cow124    |                |
