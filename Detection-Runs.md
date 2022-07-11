@@ -30,8 +30,8 @@ When you have finished the Detection Run, please name the last saved file like t
 
 | Area                   | Helper Production | Helper Beta |
 |------------------------|-------------------|-------------|
-| **Western Wynn**       |  lucy             |             |
-| **Eastern Wynn**       |                   |             |
+| **Western Wynn**       | lucy              |             |
+| **Eastern Wynn**       | TGDevourer        |             |
 | **Almuj Desert**       |                   |             |
 | **Nesaak area**        | GiantWolf         |             |
 | **Dernel area**        |                   |             |
