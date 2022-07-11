@@ -30,18 +30,18 @@ When you have finished the Detection Run, please name the last saved file like t
 
 ### Signed up helpers
 
-| Area                   | Helper Production | Helper Beta |
-|------------------------|-------------------|-------------|
-| **Western Wynn**       | lucy              |             |
-| **Eastern Wynn**       | TGDevourer        |             |
-| **Almuj Desert**       | TomaSajt          |             |
-| **Nesaak area**        | GiantWolf         | Ash         |
-| **Dernel area**        |                   |             |
-| **Corkus**             |                   |             |
+| Area                   | Helper Production | Helper Beta    |
+|------------------------|-------------------|----------------|
+| **Western Wynn**       | lucy              |                |
+| **Eastern Wynn**       | TGDevourer        |                |
+| **Almuj Desert**       | TomaSajt          |                |
+| **Nesaak area**        | GiantWolf         | Ash            |
+| **Dernel area**        |                   |                |
+| **Corkus**             |                   |                |
 | **The Sea**            | Massisei          | Trekkie_Cow124 |
-| **Western Gavel**      | AAR360            |             |
-| **Middle Gavel**       |                   |             |
-| **Eastern Gavel**      | TaintedLion       | TaintedLion |
-| **Realm of Light**     |                   |             |
-| **The Void**           |                   |             |
-| **The Silent Expanse** |                   | Larree17    |
+| **Western Gavel**      | AAR360 (🇧🇩        |                |
+| **Middle Gavel**       |                   |                |
+| **Eastern Gavel**      | TaintedLion       | TaintedLion    |
+| **Realm of Light**     |                   |                |
+| **The Void**           |                   |                |
+| **The Silent Expanse** |                   | Larree17       |
