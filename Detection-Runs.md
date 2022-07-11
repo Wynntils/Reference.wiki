@@ -33,7 +33,7 @@ When you have finished the Detection Run, please name the last saved file like t
 | **Western Wynn**       | lucy              |             |
 | **Eastern Wynn**       | TGDevourer        |             |
 | **Almuj Desert**       | TomaSajt          |             |
-| **Nesaak area**        | GiantWolf         |             |
+| **Nesaak area**        | GiantWolf         | Ash         |
 | **Dernel area**        |                   |             |
 | **Corkus**             |                   |             |
 | **The Sea**            | Massisei          | Trekkie_Cow124 |
