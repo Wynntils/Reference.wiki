@@ -32,6 +32,8 @@ When you have finished the Detection Run, please name the last saved file like t
 
 ### Signed up helpers
 
+⚠️ **Detection Runs is currently broken on Beta. For the moment, we will only collect data for production. If you have signed up for beta, feel free to make an additional run for production instead of the same area.**
+
 | Area                   | Helper Production | Helper Beta    |
 |------------------------|-------------------|----------------|
 | **Western Wynn**       | lucy              |                |
