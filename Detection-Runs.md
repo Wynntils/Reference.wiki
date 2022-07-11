@@ -42,6 +42,6 @@ When you have finished the Detection Run, please name the last saved file like t
 | **Western Gavel**      | AAR360 (🇧🇩)       |                |
 | **Middle Gavel**       |                   |                |
 | **Eastern Gavel**      | TaintedLion       | TaintedLion    |
-| **Realm of Light**     |                   |                |
-| **The Void**           |                   |                |
+| **Realm of Light**     |                   | SpartanBob     |
+| **The Void**           |                   | SpartanBob     |
 | **The Silent Expanse** | DeadEndOfTheRoad  | Larree17       |
