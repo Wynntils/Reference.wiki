@@ -30,6 +30,8 @@ To get a feel for how "far" away detection works (as far as entities are loaded)
 
 When you have finished the Detection Run, please name the last saved file like this: `<version>-<area>-<nickname>.csv`, where `<version>` is `prod` (for the normal server) or `beta`, `<area>` is a suitable designation for the area (basically, what is in bold in this table) and `<nickname>` is a way to identify you (discord or minecraft username). An example: `/detection prod-nesaak-magicus.csv`
 
+Finally, upload the file in the channel `#wynntils-dev` on our Discord, and please tag me (`@magicus`).
+
 ### Signed up helpers
 
 ⚠️ **Detection Runs is currently broken on Beta. For the moment, we will only collect data for production. If you have signed up for beta, feel free to make an additional run for production instead of the same area.**
