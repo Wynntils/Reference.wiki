@@ -49,7 +49,9 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 | **The Sea**            | Massisei          | Trekkie_Cow124 |
 | **Western Gavel**      | AAR360 (🇧🇩)       |                |
 | **Middle Gavel**       | Trekkie_Cow124 ✅  |                |
-| **Eastern Gavel**      | TaintedLion       | TaintedLion    |
+| **Canyon of the Lost** | TaintedLion ✅     |               |
+| **Molten Heights**     | TaintedLion       |               |
+| **Sky Islands**        | TaintedLion       |               |
 | **Realm of Light**     | SpartanBob ✅      | SpartanBob ✅   |
 | **The Void**           | SpartanBob ✅      | SpartanBob ✅   |
 | **The Silent Expanse** | DeadEndOfTheRoad ✅| Larree17 ✅    |
