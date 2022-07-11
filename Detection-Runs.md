@@ -39,7 +39,7 @@ When you have finished the Detection Run, please name the last saved file like t
 | **Dernel area**        |                   |             |
 | **Corkus**             |                   |             |
 | **The Sea**            | Massisei          | Trekkie_Cow124 |
-| **Western Gavel**      |                   |             |
+| **Western Gavel**      | AAR360            |             |
 | **Middle Gavel**       |                   |             |
 | **Eastern Gavel**      | TaintedLion       | TaintedLion |
 | **Realm of Light**     |                   |             |
