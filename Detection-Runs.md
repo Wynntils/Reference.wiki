@@ -48,6 +48,6 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 | **Western Gavel**      | AAR360 (🇧🇩)       |                |
 | **Middle Gavel**       | Trekkie_Cow124 ✅  |                |
 | **Eastern Gavel**      | TaintedLion       | TaintedLion    |
-| **Realm of Light**     | SpartanBob ✅      | SpartanBob     |
-| **The Void**           | SpartanBob ✅      | SpartanBob     |
+| **Realm of Light**     | SpartanBob ✅      | SpartanBob ✅   |
+| **The Void**           | SpartanBob ✅      | SpartanBob ✅   |
 | **The Silent Expanse** | DeadEndOfTheRoad ✅| Larree17 ✅    |
