@@ -32,7 +32,7 @@ When you have finished the Detection Run, please name the last saved file like t
 |------------------------|-------------------|-------------|
 | **Western Wynn**       | lucy              |             |
 | **Eastern Wynn**       | TGDevourer        |             |
-| **Almuj Desert**       |                   |             |
+| **Almuj Desert**       | TomaSajt          |             |
 | **Nesaak area**        | GiantWolf         |             |
 | **Dernel area**        |                   |             |
 | **Corkus**             |                   |             |
