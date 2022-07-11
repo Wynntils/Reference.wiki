@@ -14,13 +14,19 @@ For detection purposes, the entire world is split into the following areas:
 1.  **The Void**
 1.  **The Silent Expanse**
 
-The purpose of a Detection Run is to let Wynntils gather information about POI (Points of Interest) in that area, such as NPCs, workstations, merchants, boss altars, dungeons, booth shops, etc. This is done by running around in that area, covering all parts where any POIs are known to exist (as a rule of thumb, a POI in this context is "anything with text or a nametag", but *not* loot chests). After the run is done, the result is saved by giving the command `/detection <filename>`, e.g. `/detection prod-nesaak-magicus.csv`. The file is then found in your `.minecraft` directory. Please name your file like this: `<version>-<area>-<nickname>.csv`, where `<version>` is `prod` (for the normal server) or `beta`, `<area>` is a suitable designation for the area (basically, what is in bold in this table) and `<nickname>` is a way to identify you (discord or minecraft username).
+The purpose of a Detection Run is to let Wynntils gather information about POI (Points of Interest) in that area, such as NPCs, workstations, merchants, boss altars, dungeons, booth shops, etc. This is done by running around in that area, covering all parts where any POIs are known to exist (as a rule of thumb, a POI in this context is "anything with text or a nametag", but *not* loot chests). After the run is done, the result is saved by giving a special command.
 
-You can save multiple times during the run, to be safe against crashes etc. The data is only cleared when you log out from the server. No command is needed to start recording data for the detection run. But to minimize noise in your file, please first go to a good place to start your run, log out and log in again to clear the detection buffer.
+### How to do a Detection Run
+
+You just need to run (or walk, or ride...) around in the area. You need to get close enough for the entities to load. If you are unsure, make sure you can see them. You do not need to cover areas where you *know* there is no POIs (like up on mountains, on unhabited parts of the sea and desert etc). You need to do nothing special to start a Detection Run. But to minimize noise in your file, please first go to a good place to start your run, log out and log in again to clear the detection buffer.
+
+To save the POIs you've detected so far, give the command `/detection <filename>`. The file is then found in your `.minecraft` directory. You can save multiple times during the run, to be safe against crashes etc. The data is only cleared when you log out from the server. 
 
 To get a feel for how "far" away detection works (as far as entities are loaded), you can make a small recording just after logging in. The `/detection` command will tell you how many POIs it wrote, and you can also look at the file (it's a normal text file, with one POI per line). You will soon understand roughly how close you need to be to places to have them recorded.
 
-Signed up helpers:
+When you have finished the Detection Run, please name the last saved file like this: `<version>-<area>-<nickname>.csv`, where `<version>` is `prod` (for the normal server) or `beta`, `<area>` is a suitable designation for the area (basically, what is in bold in this table) and `<nickname>` is a way to identify you (discord or minecraft username). An example: `/detection prod-nesaak-magicus.csv`
+
+### Signed up helpers
 
 | Area                   | Helper Production | Helper Beta |
 |------------------------|-------------------|-------------|
