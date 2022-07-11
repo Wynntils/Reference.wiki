@@ -16,6 +16,8 @@ For detection purposes, the entire world is split into the following areas:
 
 The purpose of a Detection Run is to let Wynntils gather information about POI (Points of Interest) in that area, such as NPCs, workstations, merchants, boss altars, dungeons, booth shops, etc. This is done by running around in that area, covering all parts where any POIs are known to exist (as a rule of thumb, a POI in this context is "anything with text or a nametag", but *not* loot chests). After the run is done, the result is saved by giving a special command.
 
+When you are covering an area, make sure to err on the side of including too much, rather than too little. A bit of overlap is no problem, but missed areas area. If you are unsure what the reasonable borders of your area is, include a bit extra to be safe.
+
 ### How to do a Detection Run
 
 You just need to run (or walk, or ride...) around in the area. You need to get close enough for the entities to load. If you are unsure, make sure you can see them. You do not need to cover areas where you *know* there is no POIs (like up on mountains, on unhabited parts of the sea and desert etc). You need to do nothing special to start a Detection Run. But to minimize noise in your file, please first go to a good place to start your run, log out and log in again to clear the detection buffer.
