@@ -33,13 +33,13 @@ When you have finished the Detection Run, please name the last saved file like t
 | **Western Wynn**       |  lucy             |             |
 | **Eastern Wynn**       |                   |             |
 | **Almuj Desert**       |                   |             |
-| **Nesaak area**        |                   |             |
+| **Nesaak area**        | GiantWolf         |             |
 | **Dernel area**        |                   |             |
 | **Corkus**             |                   |             |
 | **The Sea**            |                   | Trekkie_Cow124 |
 | **Western Gavel**      |                   |             |
 | **Middle Gavel**       |                   |             |
 | **Eastern Gavel**      | TaintedLion       | TaintedLion |
-| **Realm of Light**     | GiantWolf         |             |
+| **Realm of Light**     |                   |             |
 | **The Void**           |                   |             |
 | **The Silent Expanse** |                   | Larree17    |
