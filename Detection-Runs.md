@@ -24,7 +24,7 @@ Signed up helpers:
 
 | Area                   | Helper Production | Helper Beta |
 |------------------------|-------------------|-------------|
-| **Western Wynn**       |                   |             |
+| **Western Wynn**       |  luc              |             |
 | **Eastern Wynn**       |                   |             |
 | **Almuj Desert**       |                   |             |
 | **Nesaak area**        |                   |             |
