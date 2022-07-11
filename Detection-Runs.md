@@ -36,10 +36,10 @@ When you have finished the Detection Run, please name the last saved file like t
 | **Nesaak area**        |                   |             |
 | **Dernel area**        |                   |             |
 | **Corkus**             |                   |             |
-| **The Sea**            |                   |             |
+| **The Sea**            |                   | Trekkie_Cow124 |
 | **Western Gavel**      |                   |             |
 | **Middle Gavel**       |                   |             |
 | **Eastern Gavel**      |                   |             |
 | **Realm of Light**     |                   |             |
 | **The Void**           |                   |             |
-| **The Silent Expanse** |                   |             |
+| **The Silent Expanse** |                   | Larree17    |
