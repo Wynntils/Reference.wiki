@@ -39,7 +39,7 @@ When you have finished the Detection Run, please name the last saved file like t
 | **The Sea**            |                   | Trekkie_Cow124 |
 | **Western Gavel**      |                   |             |
 | **Middle Gavel**       |                   |             |
-| **Eastern Gavel**      |                   |             |
+| **Eastern Gavel**      | TaintedLion       | TaintedLion |
 | **Realm of Light**     |                   |             |
 | **The Void**           |                   |             |
 | **The Silent Expanse** |                   | Larree17    |
