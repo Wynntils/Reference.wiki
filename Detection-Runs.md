@@ -9,7 +9,9 @@ For detection purposes, the entire world is split into the following areas:
 1.  **The Sea** (all other inhabited islands and POIs on the sea)
 1.  **Western Gavel** (up to level 60 parts; roughly between Llevigar, Olux, Bucie, Geliboard)
 1.  **Middle Gavel** (level 60+ to <80; between Eastern and Western Gavel; roughly between Kander, Efilim, Aldorei, Letvus and Gert Camp)
-1.  **Eastern Gavel** (level 80+ parts; roughly between Thanos, Molten Heights, Jofash Dock and Kandon Beda).
+1.  **Canyon of the Lost** (Eltom, Thanos to  Kandon Beda).
+1.  **Molten Heights** (MH, Maex, Rodoroc).
+1.  **Sky Islands** (SI, Ahmsord, Jofash Dock).
 1.  **Realm of Light**
 1.  **The Void**
 1.  **The Silent Expanse**
