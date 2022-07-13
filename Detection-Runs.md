@@ -1,5 +1,6 @@
 For detection purposes, the entire world is split into the following areas:
 
+1.  **Tutorial area**
 1.  **Western Wynn** (west of the river; roughly between Katoa, Nemract, Time Valley, Pigmen Ravine and Elkurn)
 1.  **Eastern Wynn** (east of the river; roughly between Saints Row, Roots of Corruption, Abandoned Mines, Bremminglar)
 1.  **Almuj Desert** (Almuj, the desert, Rymek, the mesa)
@@ -40,6 +41,7 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 
 | Area                   | Helper Production | Helper Beta    |
 |------------------------|-------------------|----------------|
+| **Tutorial area**       | lucy ✅            |                |
 | **Western Wynn**       | lucy ✅            |                |
 | **Eastern Wynn**       | TGDevourer        |                |
 | **Almuj Desert**       | TomaSajt ✅, Bill8 ✅ | 2eZ4u ✅        |
