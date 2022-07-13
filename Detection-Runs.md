@@ -41,12 +41,12 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 
 | Area                   | Helper Production | Helper Beta    |
 |------------------------|-------------------|----------------|
-| **Tutorial area**       | lucy ✅            |                |
-| **Western Wynn**       | lucy ✅            |                |
+| **Tutorial area**      | lucy ✅            |               |
+| **Western Wynn**       | lucy ✅            |               |
 | **Eastern Wynn**       | TGDevourer        |                |
-| **Almuj Desert**       | TomaSajt ✅, Bill8 ✅ | 2eZ4u ✅        |
+| **Almuj Desert**       | TomaSajt ✅, Bill8 ✅ | 2eZ4u ✅    |
 | **Nesaak area**        | GiantWolf ✅      | Ash ✅          |
-| **Dernel area**        | Nic ✅            | SpartanBob      |
+| **Dernel area**        | Nic ✅            | SpartanBob ✅   |
 | **Corkus**             | Nic ✅             | Ash            |
 | **The Sea**            | Massisei ✅        | Trekkie_Cow124 ✅, Ash |
 | **Western Gavel**      | AAR360 (🇧🇩) ✅     |                |
