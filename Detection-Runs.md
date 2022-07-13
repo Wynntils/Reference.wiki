@@ -7,7 +7,7 @@ For detection purposes, the entire world is split into the following areas:
 1.  **Nesaak area** (Nesaak, Lusuco, House of Twain)
 1.  **Dernel area** (Troms, Temple of Legends, Dernel Jungle, the Bridge)
 1.  **Corkus** (Corkus + Legendary Island)
-1.  **The Sea** (all other inhabited islands and POIs on the sea)
+1.  **The Ocean** (all other inhabited islands and POIs on the sea)
 1.  **Western Gavel** (up to level 60 parts; roughly between Llevigar, Olux, Bucie, Geliboard)
 1.  **Middle Gavel** (level 60+ to <80; between Eastern and Western Gavel; roughly between Kander, Efilim, Aldorei, Letvus and Gert Camp)
 1.  **Canyon of the Lost** (Eltom, Thanos to  Kandon Beda).
@@ -48,7 +48,7 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 | **Nesaak area**        | GiantWolf ✅      | Ash ✅          |
 | **Dernel area**        | Nic ✅            | SpartanBob ✅   |
 | **Corkus**             | Nic ✅             | Ash            |
-| **The Sea**            | Massisei ✅        | Trekkie_Cow124 ✅, Ash |
+| **The Ocean**          | Massisei ✅        | Trekkie_Cow124 ✅, Ash |
 | **Western Gavel**      | AAR360 (🇧🇩) ✅     |                |
 | **Middle Gavel**       | Trekkie_Cow124 ✅  | Trekkie_Cow124 ✅  |
 | **Canyon of the Lost** | TaintedLion ✅     | TaintedLion ✅ |
