@@ -49,7 +49,7 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 | **Dernel area**        | Nic ✅            | SpartanBob ✅   |
 | **Corkus**             | Nic ✅             | Ash            |
 | **The Ocean**          | Massisei ✅        | Trekkie_Cow124 ✅, Ash |
-| **Western Gavel**      | AAR360 (🇧🇩) ✅     |                |
+| **Western Gavel**      | AAR360 (🇧🇩) ✅     | Trekkie_Cow124   |
 | **Middle Gavel**       | Trekkie_Cow124 ✅  | Trekkie_Cow124 ✅  |
 | **Canyon of the Lost** | TaintedLion ✅     | TaintedLion ✅ |
 | **Molten Heights**     | TaintedLion ✅     | TaintedLion ✅ |
