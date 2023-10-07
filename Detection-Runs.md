@@ -32,7 +32,7 @@ Find up to date information in our [Discord](discord.gg/wynntils), #data-detecti
 | **Tutorial area**      |         | threeey        |
 | **Western Wynn**       |         | threeey        |
 | **Eastern Wynn**       |         |         |
-| **Almuj Desert**       |         |         |
+| **Almuj Desert**       |         | zepuuu         |
 | **Nesaak area**        |         |         |
 | **Dernel area**        |         |         |
 | **Corkus**             |         |         |
@@ -44,4 +44,4 @@ Find up to date information in our [Discord](discord.gg/wynntils), #data-detecti
 | **Sky Islands**        |         |         |
 | **Realm of Light**     |         |         |
 | **The Void**           |         |         |
-| **The Silent Expanse** |         |         |
+| **The Silent Expanse** |         | amashes        |
