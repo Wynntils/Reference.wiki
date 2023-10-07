@@ -41,19 +41,19 @@ Finally, upload the file in the channel `#wynntils-dev` on our Discord, and plea
 
 | Area                   | Helper Production | Helper Beta    |
 |------------------------|-------------------|----------------|
-| **Tutorial area**      | lucy ✅            |               |
-| **Western Wynn**       | lucy ✅            |               |
-| **Eastern Wynn**       | TGDevourer        |                |
-| **Almuj Desert**       | TomaSajt ✅, Bill8 ✅ | 2eZ4u ✅    |
-| **Nesaak area**        | GiantWolf ✅      | Ash ✅          |
-| **Dernel area**        | Nic ✅            | SpartanBob ✅   |
-| **Corkus**             | Nic ✅             | Ash            |
-| **The Ocean**          | Massisei ✅        | Trekkie_Cow124 ✅, Ash |
-| **Western Gavel**      | AAR360 (🇧🇩) ✅     | Trekkie_Cow124   |
-| **Middle Gavel**       | Trekkie_Cow124 ✅  | Trekkie_Cow124 ✅  |
-| **Canyon of the Lost** | TaintedLion ✅     | TaintedLion ✅ |
-| **Molten Heights**     | TaintedLion ✅     | TaintedLion ✅ |
-| **Sky Islands**        | TaintedLion ✅     | TaintedLion ✅ |
-| **Realm of Light**     | SpartanBob ✅      | SpartanBob ✅   |
-| **The Void**           | SpartanBob ✅      | SpartanBob ✅   |
-| **The Silent Expanse** | DeadEndOfTheRoad ✅| Larree17 ✅    |
+| **Tutorial area**      |         |               |
+| **Western Wynn**       |             |               |
+| **Eastern Wynn**       |        |                |
+| **Almuj Desert**       |   |      |
+| **Nesaak area**        |        |            |
+| **Dernel area**        |              |     |
+| **Corkus**             |               |             |
+| **The Ocean**          |          |    |
+| **Western Gavel**      |       |    |
+| **Middle Gavel**       |    |    |
+| **Canyon of the Lost** |       |   |
+| **Molten Heights**     |       |   |
+| **Sky Islands**        |       |   |
+| **Realm of Light**     |        |     |
+| **The Void**           |        |     |
+| **The Silent Expanse** |  |     |
