@@ -33,8 +33,8 @@ Find up to date information in our [Discord](discord.gg/wynntils), #data-detecti
 | **Western Wynn**       |         | threeey        |
 | **Eastern Wynn**       |         |         |
 | **Almuj Desert**       |         | zepuuu         |
-| **Nesaak area**        |         |         |
-| **Dernel area**        |         |         |
+| **Nesaak area**        |         | mostlyturquoise        |
+| **Dernel area**        |         | mostlyturquoise        |
 | **Corkus**             |         |         |
 | **The Ocean**          |         |         |
 | **Western Gavel**      |         |         |
