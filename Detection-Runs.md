@@ -17,7 +17,7 @@ For detection purposes, the entire world is split into the following areas:
 1.  **The Void**
 1.  **The Silent Expanse**
 
-The purpose of a Detection Run is to let Wynntils gather information about POI (Points of Interest) in that area, such as NPCs, workstations, merchants, boss altars, dungeons, booth shops, etc. This is done by running around in that area, covering all parts where any POIs are known to exist (as a rule of thumb, a POI in this context is "anything with text or a nametag", but *not* loot chests). After the run is done, the result is saved by giving a special command.
+The purpose of a Detection Run is to let Wynntils gather information about POI (Points of Interest) in that area, such as NPCs, workstations, merchants, boss altars, dungeons, booth shops, etc. This is done by running around in that area, covering all parts where any POIs are known to exist (as a rule of thumb, a POI in this context is "anything with text or a nametag", but *not* loot chests). The data is auto saved, you can use the Crowd Sourcing GUI to copy it.
 
 When you are covering an area, make sure to err on the side of including too much, rather than too little. A bit of overlap is no problem, but missed areas area. If you are unsure what the reasonable borders of your area is, include a bit extra to be safe.
 
