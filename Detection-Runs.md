@@ -23,37 +23,25 @@ When you are covering an area, make sure to err on the side of including too muc
 
 ### How to do a Detection Run
 
-⚠️ First, start by going to Wynntils settings, **Map** > **Telemetry** > **Enable Location Detection**. This needs to be turned on! 
-
-You just need to run (or walk, or ride...) around in the area. You need to get close enough for the entities to load. If you are unsure, make sure you can see them. You do not need to cover areas where you *know* there is no POIs (like up on mountains, on unhabited parts of the sea and desert etc). You need to do nothing special to start a Detection Run (apart from turning on the setting). But to minimize noise in your file, please first go to a good place to start your run, log out and log in again to clear the detection buffer.
-
-To save the POIs you've detected so far, give the command `/detection <filename>`. The file is then found in your `.minecraft` directory. You can save multiple times during the run, to be safe against crashes etc. The data is only cleared when you log out from the server. 
-
-To get a feel for how "far" away detection works (as far as entities are loaded), you can make a small recording just after logging in. The `/detection` command will tell you how many POIs it wrote, and you can also look at the file (it's a normal text file, with one POI per line). You will soon understand roughly how close you need to be to places to have them recorded. (Ignore the lines marked `Other` -- they are most likely not correct and will not be included in the final dataset.)
-
-When you have finished the Detection Run, please name the last saved file like this: `<version>-<area>-<nickname>.csv`, where `<version>` is `prod` (for the normal server) or `beta`, `<area>` is a suitable designation for the area (basically, what is in bold in this table) and `<nickname>` is a way to identify you (discord or minecraft username). An example: `/detection prod-nesaak-magicus.csv`
-
-Finally, upload the file in the channel `#wynntils-dev` on our Discord, and please tag me (`@magicus`).
+Find up to date information in our [Discord](discord.gg/wynntils), #data-detectives channel.
 
 ### Signed up helpers
 
-⚠️ **Make sure you are on Cutting Edge versions, and not Stable releases of Wynntils.**
-
-| Area                   | Helper Production | Helper Beta    |
-|------------------------|-------------------|----------------|
-| **Tutorial area**      |         |               |
-| **Western Wynn**       |             |               |
-| **Eastern Wynn**       |        |                |
-| **Almuj Desert**       |   |      |
-| **Nesaak area**        |        |            |
-| **Dernel area**        |              |     |
-| **Corkus**             |               |             |
-| **The Ocean**          |          |    |
-| **Western Gavel**      |       |    |
-| **Middle Gavel**       |    |    |
-| **Canyon of the Lost** |       |   |
-| **Molten Heights**     |       |   |
-| **Sky Islands**        |       |   |
-| **Realm of Light**     |        |     |
-| **The Void**           |        |     |
-| **The Silent Expanse** |  |     |
+| Area                   | Mapped  | 
+|------------------------|---------|
+| **Tutorial area**      |         |
+| **Western Wynn**       |         |
+| **Eastern Wynn**       |         |
+| **Almuj Desert**       |         |
+| **Nesaak area**        |         |
+| **Dernel area**        |         |
+| **Corkus**             |         |
+| **The Ocean**          |         |
+| **Western Gavel**      |         |
+| **Middle Gavel**       |         |
+| **Canyon of the Lost** |         |
+| **Molten Heights**     |         |
+| **Sky Islands**        |         |
+| **Realm of Light**     |         |
+| **The Void**           |         |
+| **The Silent Expanse** |         |
