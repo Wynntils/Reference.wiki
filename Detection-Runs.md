@@ -39,7 +39,7 @@ Find up to date information in our [Discord](discord.gg/wynntils), #data-detecti
 | **The Ocean**          |         |         |
 | **Western Gavel**      |         |         |
 | **Middle Gavel**       |         |         |
-| **Canyon of the Lost** |         |         |
+| **Canyon of the Lost** |         | menace_to_society15        |
 | **Molten Heights**     |         |         |
 | **Sky Islands**        |         |         |
 | **Realm of Light**     |         |         |
