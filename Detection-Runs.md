@@ -27,21 +27,21 @@ Find up to date information in our [Discord](discord.gg/wynntils), #data-detecti
 
 ### Signed up helpers
 
-| Area                   | Mapped  | 
-|------------------------|---------|
-| **Tutorial area**      |         |
-| **Western Wynn**       |         |
-| **Eastern Wynn**       |         |
-| **Almuj Desert**       |         |
-| **Nesaak area**        |         |
-| **Dernel area**        |         |
-| **Corkus**             |         |
-| **The Ocean**          |         |
-| **Western Gavel**      |         |
-| **Middle Gavel**       |         |
-| **Canyon of the Lost** |         |
-| **Molten Heights**     |         |
-| **Sky Islands**        |         |
-| **Realm of Light**     |         |
-| **The Void**           |         |
-| **The Silent Expanse** |         |
+| Area                   | Mapped  | Users   |
+|------------------------|---------|---------|
+| **Tutorial area**      |         | threeey        |
+| **Western Wynn**       |         | threeey        |
+| **Eastern Wynn**       |         |         |
+| **Almuj Desert**       |         |         |
+| **Nesaak area**        |         |         |
+| **Dernel area**        |         |         |
+| **Corkus**             |         |         |
+| **The Ocean**          |         |         |
+| **Western Gavel**      |         |         |
+| **Middle Gavel**       |         |         |
+| **Canyon of the Lost** |         |         |
+| **Molten Heights**     |         |         |
+| **Sky Islands**        |         |         |
+| **Realm of Light**     |         |         |
+| **The Void**           |         |         |
+| **The Silent Expanse** |         |         |
