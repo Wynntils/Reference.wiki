@@ -36,7 +36,7 @@ Find up to date information in our [Discord](discord.gg/wynntils), #data-detecti
 | **Nesaak area**        |         | mostlyturquoise        |
 | **Dernel area**        |         | mostlyturquoise        |
 | **Corkus**             |         |         |
-| **The Ocean**          |         |         |
+| **The Ocean**          |         | mostlyturquoise        |
 | **Western Gavel**      |         |         |
 | **Middle Gavel**       |         |         |
 | **Canyon of the Lost** |         | menace_to_society15        |
